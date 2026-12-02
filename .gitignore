@@ -1,0 +1,27 @@
+# Revit / BIM files (keep models out of Git)
+*.rvt
+*.rfa
+*.rte
+*.rft
+*.nwd
+*.nwc
+*.nwf
+*.ifc
+*.dwg
+*.bak
+*.0001.*
+*_backup/
+Revit_temp/
+# Python
+__pycache__/
+*.pyc
+.venv/
+# C# / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
